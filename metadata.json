@@ -1,0 +1,6 @@
+{
+  "name": "Unavu Paalam",
+  "description": "Unavu Paalam (Food Bridge) connects hotels, bakeries, caterers, and homes with local shelters and NGOs to redistribute surplus food, saving meals and preventing landfills.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
